@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Wageni Guide</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header>
+    <h1 id="brand">Wageni Guide</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" id="nav-home">Accueil</a></li>
+        <li><a href="#" id="nav-problems">Problèmes</a></li>
+        <li><a href="#" id="nav-solutions">Solutions</a></li>
+        <li><a href="contact.html" id="nav-contact" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang-buttons">
+      <button id="btn-sw">SW</button>
+      <button id="btn-fr">FR</button>
+      <button id="btn-en">EN</button>
+    </div>
+  </header>
+
+  <section class="contact-section">
+    <h2 id="title">Contactez-nous 📩</h2>
+    <p id="subtitle" class="subtitle">Nous serions ravis d’avoir de vos nouvelles !</p>
+
+    <div class="contact-container">
+      <form id="contact-form">
+        <input id="name" type="text" placeholder="Nom complet" required>
+        <input id="email" type="email" placeholder="Votre email" required>
+        <input id="subject" type="text" placeholder="Sujet">
+        <textarea id="message" placeholder="Écrivez votre message..." rows="6"></textarea>
+        <button type="submit" id="send-btn">Envoyer</button>
+      </form>
+
+      <div class="map">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.742048341938!2d32.58108387496523!3d0.3157999997190354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb6a5d5e2ef5%3A0x2d5e6d63263ccfd!2sKampala%2C%20Uganda!5e0!3m2!1sfr!2sug!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p id="footer">&copy; 2025 Wageni Guide. Tous droits réservés.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
